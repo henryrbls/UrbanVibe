@@ -1,0 +1,185 @@
+/* ----------------------- GENERAL ----------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    color: #333;
+    padding-top: 80px; /* espacio para header fijo */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ----------------------- HEADER ----------------------- */
+header {
+    background-color: #111;
+    padding: 15px 0;
+    text-align: center;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover,
+.activo {
+    color: #f39c12;
+}
+
+/* ----------------------- INICIO ----------------------- */
+.inicio {
+    background-image: url('img/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+.hero {
+    max-width: 800px;
+    margin: 150px auto 100px;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.redes a {
+    color: #f39c12;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.redes a:hover {
+    text-decoration: underline;
+}
+
+/* ----------------------- BLOG ----------------------- */
+.contenido {
+    flex: 1;
+    margin: 40px auto;
+    max-width: 900px;
+    line-height: 1.8;
+    text-align: justify;
+    padding: 20px;
+}
+
+.contenido h2 {
+    color: #f39c12;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+/* ----------------------- GALERÍA ----------------------- */
+.galeria {
+    flex: 1;
+    text-align: center;
+    padding: 100px 20px 40px;
+}
+
+.galeria-fotos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.galeria img {
+    width: 250px;
+    border-radius: 10px;
+    transition: transform 0.3s, filter 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+    filter: grayscale(70%);
+}
+
+/* ----------------------- VIDEOS ----------------------- */
+.videos {
+    flex: 1;
+    text-align: center;
+    padding: 100px 20px 40px;
+}
+
+.video-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+iframe {
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+/* ----------------------- FOOTER ----------------------- */
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    margin-top: auto;
+    width: 100%;
+}
+
+/* ----------------------- RESPONSIVE ----------------------- */
+@media (max-width: 768px) {
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .galeria img {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    iframe {
+        width: 100%;
+        height: 250px;
+    }
+}
